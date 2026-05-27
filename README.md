@@ -1,66 +1,73 @@
-# 💻 Repositório de PTIC - ETEC Vasco Antônio Venchiarutti
 
-![GitHub repo size](https://img.shields.io/badge/repositório-escolar-blue)
-![Status](https://img.shields.io/badge/status-em%20andamento-yellow)
-![Curso](https://img.shields.io/badge/curso-Desenvolvimento%20de%20Sistemas-green)
+# 📂 Central de Estudos - PTIC
 
----
-
-## 👨‍💻 Autor
-**Daniel Teixeira Vitoriano**
+> Repositório criado para registrar atividades e conteúdos desenvolvidos na disciplina de Projetos de Tecnologia da Informação e Comunicação.
 
 ---
 
-## 🏫 Escola
-**ETEC Vasco Antônio Venchiarutti - ETECVAV**
+## 👤 Informações do aluno
+
+**Nome:** Daniel Teixeira Vitoriano  
+**Turma:** Informática Para Internet 
+**Grupo:** INFONET ACDK
 
 ---
 
-## 📚 Matéria
-**Projetos de Tecnologia da Informação e Comunicação (PTIC)**
+## 🏫 Unidade de Ensino
+
+**ETEC Vasco Antônio Venchiarutti**  
+Jundiaí - SP
 
 ---
 
-## 📖 Apresentação
+## 🖥️ Sobre este espaço
 
-Este repositório foi desenvolvido com a finalidade de reunir os conteúdos e trabalhos realizados na disciplina de PTIC durante o curso técnico.
+Este ambiente foi criado para organizar os materiais produzidos durante as aulas de PTIC.
 
-Aqui serão armazenadas atividades propostas em aula, projetos em grupo, materiais de apoio e estudos relacionados à área de tecnologia e comunicação.
+Ao longo do semestre serão adicionados exercícios, pesquisas, apresentações e demais atividades relacionadas à disciplina.
 
----
-
-## 🛠️ Recursos Utilizados
-
-Durante o desenvolvimento das atividades foram utilizados:
-
-- 📝 Microsoft Word
-- 📊 PowerPoint
-- 📂 Pacote Office
-- 💻 GitHub
+A proposta é manter tudo armazenado em um único lugar, facilitando o acesso aos arquivos e acompanhando a evolução das atividades realizadas.
 
 ---
 
-## 📁 Organização
+## 📌 Conteúdos armazenados
+
+✔️ Exercícios de aula  
+✔️ Pesquisas e anotações  
+✔️ Projetos desenvolvidos  
+✔️ Apresentações  
+✔️ Materiais de apoio
+
+---
+
+## 🔧 Plataformas e recursos
+
+- Microsoft Word
+- PowerPoint
+- GitHub
+- Navegador Web
+- Ferramentas digitais utilizadas em aula
+
+---
+
+## 📁 Separação dos arquivos
 
 ```bash
-📁 atividades-aula/
-📁 trabalhos/
-📁 materiais/
-📁 anotações/
+📁 exercicios
+📁 pesquisas
+📁 apresentacoes
+📁 projetos
+📁 apoio
 ```
 
 ---
 
-## 🎯 Finalidade
+## 🎯 Objetivo do repositório
 
-O principal objetivo deste repositório é acompanhar o desenvolvimento das atividades da disciplina, organizar os arquivos produzidos e registrar a evolução dos conhecimentos adquiridos ao longo do curso.
-
----
-
-## 👥 Grupo
-**INFONET ACDK**
+Registrar e organizar os trabalhos acadêmicos da disciplina, além de acompanhar o desenvolvimento dos conteúdos e projetos realizados durante o curso técnico.
 
 ---
 
-## 📬 Contato
-📧 **Email:** vitorianodaniel566@gmail.com
+## ✉️ Contato
+
+**Email:** vitorianodaniel566@gmail.com
